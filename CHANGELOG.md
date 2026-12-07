@@ -1,3 +1,10 @@
+# [1.17.0](https://github.com/AutomationDojo/reusable-cicd/compare/v1.16.1...v1.17.0) (2026-12-07)
+
+
+### Features
+
+* **cloudflare-pages-cleanup:** add a runs-on input ([#34](https://github.com/AutomationDojo/reusable-cicd/issues/34)) ([2a79c74](https://github.com/AutomationDojo/reusable-cicd/commit/2a79c74f3767f204ab2938bfc9fcc9a0c3d72cca))
+
 ## [1.16.1](https://github.com/AutomationDojo/reusable-cicd/compare/v1.16.0...v1.16.1) (2026-11-18)
 
 
