@@ -2,6 +2,12 @@ name: Cleanup Cloudflare Deployments
 
 on:
   workflow_call:
+    inputs:
+      runs-on:
+        description: "Runner to run the cleanup on (a GitHub-hosted label or a self-hosted runner)"
+        type: string
+        required: false
+        default: ubuntu-latest
     secrets:
       CF_API_TOKEN:
         description: "Cloudflare API token"
@@ -15,7 +21,7 @@ on:
 
 jobs:
   cleanup:
-    runs-on: ubuntu-latest
+    runs-on: ${{ inputs.runs-on }}
     
     steps:
       - name: Download cleanup script
