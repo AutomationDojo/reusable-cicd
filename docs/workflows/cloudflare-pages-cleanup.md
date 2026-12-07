@@ -2,6 +2,12 @@
 
 Reusable workflow that deletes all Cloudflare Pages deployments for a given project. It downloads and runs a cleanup script that removes deployments (including aliased ones) via the Cloudflare API.
 
+## Inputs
+
+| Name | Description | Default |
+|------|-------------|---------|
+| `runs-on` | Runner to run the cleanup on: a GitHub-hosted label or a self-hosted runner. | `ubuntu-latest` |
+
 ## Secrets
 
 | Name | Description |
